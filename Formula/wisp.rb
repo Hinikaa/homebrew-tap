@@ -2,7 +2,7 @@ class Wisp < Formula
   desc "Small Linux & macOS shell in C++17 with Lua 5.4 and structured pipelines"
   homepage "https://github.com/Hinikaa/wisp"
   url "https://github.com/Hinikaa/wisp/archive/refs/tags/v3.3.0.tar.gz"
-  sha256 "1de3f78b955f29a0d0e01fd57b747737f41e0dd0b28b1a0db9f66081b9d04570"
+  sha256 "765c87c8b698d80f39fdb43ac2866927d8e65c49279159f037e2fc9f0e7321de"
   license "MIT"
 
   depends_on "pkg-config" => :build
